@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Download Center</title>
+    <style>
+        :root {
+            --primary: #007AFF;
+            --dark: #1d1d1f;
+            --light: #f5f5f7;
+            --danger: #ff3b30; /* Added Red color variable */
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--light);
+            margin: 0;
+            display: flex;
+            flex-direction: column; /* Changed to column to accommodate footer */
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            text-align: center;
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            max-width: 400px;
+            width: 90%;
+        }
+
+        /* Marquee Styling */
+        .scrolling-text {
+            color: var(--danger);
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        h1 { color: var(--dark); font-size: 24px; margin-bottom: 10px; }
+        p { color: #86868b; margin-bottom: 30px; }
+
+        .btn {
+            background-color: var(--primary);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover { background-color: #0056b3; }
+
+        #activation-area {
+            display: none;
+            margin-top: 25px;
+            padding-top: 20px;
+            border-top: 1px solid #d2d2d7;
+        }
+
+        input {
+            width: 80%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #d2d2d7;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        footer {
+            margin-top: 20px;
+            color: #86868b;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <marquee class="scrolling-text" behavior="scroll" direction="left">
+        DOWNLOAD IPHONE PREDICTOR NOW - LIMITED ACCESS
+    </marquee>
+
+    <h1>Software Portal</h1>
+    <p>Version 2.4.0 for iOS</p>
+    
+    <button class="btn" onclick="showActivation()">Download for iPhone</button>
+
+    <div id="activation-area">
+        <h3>Enter Activation Code</h3>
+        <p>Please enter your 16-digit license key to verify your account and start the download.</p>
+        <input type="text" placeholder="XXXX-XXXX-XXXX-XXXX">
+        <br>
+        <button class="btn" style="background: #34c759;" onclick="verifyCode()">Activate & Download</button>
+    </div>
+</div>
+
+<footer>iPhone Aviator Predictor</footer>
+
+<script>
+    function showActivation() {
+        document.getElementById('activation-area').style.display = 'block';
+    }
+
+    function verifyCode() {
+        alert("Verification in progress... Please ensure your license is valid.");
+    }
+</script>
+
+</body>
+</html>
